@@ -14,7 +14,7 @@
     "express": "^4.19.2",
     "helmet": "^7.1.0",
     "morgan": "^1.10.0",
-    "pi-backend": "^0.3.0",
+    "pi-backend": "0.2.5",
     "sqlite3": "^5.1.7",
     "better-sqlite3": "^9.4.0",
     "zod": "^3.23.8",
